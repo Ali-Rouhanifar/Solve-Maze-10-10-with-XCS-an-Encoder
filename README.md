@@ -7,10 +7,17 @@ Here, the encoder represents the agent’s position, local walls, and relative g
 condition → action
 
 For example:
+
 #1#0#1#0#1#0#1#1 : UP
+
 The symbols mean:
+
 •	0: blocked or false.
+
 •	1: free or true.
+
 •	#: wildcard.
+
 •	The action is one of UP, DOWN, LEFT, or RIGHT.
+
 XCS is suitable for this task because it learns a population of condition–action rules and updates their prediction, error, and fitness values according to reinforcement-learning rewards. Maze problems have also been studied with XCS in multi-step reinforcement-learning settings
